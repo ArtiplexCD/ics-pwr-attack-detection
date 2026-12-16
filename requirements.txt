@@ -1,0 +1,6 @@
+asyncua
+numpy
+pandas
+matplotlib
+scikit-learn
+aakr
